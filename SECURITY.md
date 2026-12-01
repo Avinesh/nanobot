@@ -89,7 +89,7 @@ Set `"tools.exec.sandbox"` to wrap every shell command in an OS sandbox. Both ba
 
 | Backend | Value | Platform | Requires |
 |---------|-------|----------|----------|
-| [bubblewrap](https://github.com/containers/bubblewrap) | `"bwrap"` | Linux | `bwrap` (`apt install bubblewrap`). Pre-installed in the official Docker image. |
+| [bubblewrap](https://github.com/containers/bubblewrap) | `"bwrap"` | Linux | `bwrap` (`apt install bubblewrap` on Debian/Ubuntu, `zypper install bubblewrap` on openSUSE). Pre-installed in the official Docker image. |
 | Seatbelt | `"seatbelt"` | macOS | `sandbox-exec(1)`, shipped with macOS. |
 
 **Windows has no OS shell sandbox:** nanobot logs a warning and runs commands unsandboxed (disable shell execution if workspace guards are not enough).
